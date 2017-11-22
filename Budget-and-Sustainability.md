@@ -1,6 +1,6 @@
 # Budget & Sustainability
 
-Discussion on this topic should be addressed here: https://docs.google.com/document/d/1QkWDblIetxMKwDgPklK9Gi9oRaz8_6pReWSyNHpNL8Q/edit 
+Discussion on this topic should be addressed here: https://github.com/openlearninglabs/administration/issues/5
 
 ## Budget
 
@@ -14,18 +14,24 @@ $8000 USD / month
 ### Funding sources
 15% from the following collectives
 
-* Open Social
-  * [Drupal Dojo](https://opencollective.com/drupaldojo)
+
+* [Drupal Dojo](https://opencollective.com/drupaldojo)
+* [Open Ulmus](https://opencollective.com/openulmus)
+* [Drupal Open Learning](https://opencollective.com/drupalopenlearning)
+* [AMTV Digital Network](https://opencollective.com/amtv)
+* Open Media Learning
+
+* [All Music Television](https://opencollective.com/amtv-collective)  
+* [Sounds and Colors Radio](https://opencollective.com/amtv-collective)
+
+* [Open Producer platform](https://opencollective.com/openproducer-platform)
+
+* [Open Source Collective](https://opencollective.com/opensource)
+
 * [ELMS:LN](https://opencollective.com/elmsln)
-  * [Open Ulmus](https://opencollective.com/openulmus)
-  * [Drupal Open Learning](https://opencollective.com/drupalopenlearning)
-  * [AMTV Digital Network](https://opencollective.com/amtv)
-  * Open Media Learning
-* Thunder
-  * [All Music Television](https://opencollective.com/amtv-collective)  
-  * [Sounds and Colors Radio](https://opencollective.com/amtv-collective)
 * [Aegir](https://opencollective.com/aegir)
-  * [Open Producer platform](https://opencollective.com/openproducer-platform)
+* Thunder
+* Open Social
 * LibreTime
 
 
