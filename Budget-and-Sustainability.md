@@ -1,5 +1,3 @@
-# Budget & Sustainability
-
 Discussion on this topic should be addressed here: https://github.com/openlearninglabs/administration/issues/5
 
 ## Budget
