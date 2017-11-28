@@ -17,13 +17,36 @@ The initial operating budget will be derived from the following:
 
 ![open learning labs projects - google sheets 2017-11-21 20-12-22](https://user-images.githubusercontent.com/113996/33109759-4ad94388-cef8-11e7-828c-32b93746ed19.png)
 
-### Sustainability
+## Sustainability
 Projects and services are generally broken out as follows -
 
-- Providing a variety of services in partnership with existing OSS projects (ELMS:LN, Open Social, Thunder, LibreTime, Aegir)
-- Providing and/or supporting white label PaaS or SaaS offerings for new or existing open communities or initiatives (Open Ulmus, Drupal Open Learning, Drupal Dojo, Open Media Learning, AMTV Digital Network, OpenProducer platform, Open Collective)
-- Managing and expanding existing partner platforms (All Music Television, Sounds and Colors Radio)
-- Creating and managing vendor/partner/project facing service offerings (Open Learning Labs, OpenProducer Collective) 
+### Sustaining OSS
+Providing a variety of services in partnership with existing OSS projects 
+* ELMS:LN
+* Open Social
+* Thunder
+* LibreTime
+* Aegir
+
+### White Label Service offerings
+Creating and managing vendor/partner/project facing service offerings 
+* Open Learning Labs
+* OpenProducer Collective
+
+Providing and/or supporting white label PaaS or SaaS offerings for new or existing open communities or initiatives 
+* Open Ulmus
+   * Drupal Open Learning
+   * Drupal Dojo
+   * AMTV Digital Network
+   * Open Media Learning
+   * Open Collective
+ * OpenProducer platform 
+
+### Open Media Networks
+Managing and expanding existing partner platforms 
+
+* All Music Television
+* Sounds and Colors Radio
 
 While some projects require a significant amount upfront time required to be market ready or have sponsor/backer value; for the most part, the amount of available budget in a collective will dictate the amount of actual work project team members will commit. 
 
