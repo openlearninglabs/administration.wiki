@@ -23,24 +23,25 @@ Projects and services are generally broken out as follows -
 ### Sustaining OSS
 Providing a variety of services in partnership with existing OSS projects 
 * ELMS:LN
+* Open Ulmus
+* OpenProducer
 * Open Social
 * Thunder
 * LibreTime
 * Aegir
 
 ### White Label Service offerings
-Creating and managing vendor/partner/project facing service offerings 
-* Open Learning Labs
+Providing and/or supporting white label PaaS or SaaS offerings for new or existing open communities or initiatives 
+
+#### Open Ulmus PaaS
+* Drupal Open Learning
+* Drupal Dojo
+* AMTV Digital Network
+* Open Media Learning
 * OpenProducer Collective
 
-Providing and/or supporting white label PaaS or SaaS offerings for new or existing open communities or initiatives 
-* Open Ulmus
-   * Drupal Open Learning
-   * Drupal Dojo
-   * AMTV Digital Network
-   * Open Media Learning
-   * Open Collective
- * OpenProducer platform 
+#### OpenProducer SaaS 
+* OpenProducer
 
 ### Open Media Networks
 Managing and expanding existing partner platforms 
