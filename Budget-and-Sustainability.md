@@ -34,10 +34,11 @@ Priority OSS projects and collectives include:
 * ELMS:LN
 * Open Ulmus
 * OpenProducer
+* Aegir
 * Open Social
 * Thunder
 * LibreTime
-* Aegir
+
 
 ### White Label Service offerings
 Providing and/or supporting white label PaaS or SaaS offerings for new or existing open communities or initiatives 
@@ -67,9 +68,11 @@ Funds can flow as follows:
 - Partner collective sponsors monthly amount to white label provider (Open Ulmus, Aegir) for hosting and add-on services
 - Individuals doing the work can expense or invoice against [Open Learning Labs collective](https://opencollective.com/openlearninglabs) or platform collective. 
 
+Priority partner projects include:
 * All Music Television
 * Sounds and Colors Radio
 
+## Additional Notes
 While some projects require a significant amount upfront time required to be market ready or have sponsor/backer value; for the most part, the amount of available budget in a collective will dictate the amount of actual work project team members will commit. 
 
 Likewise, the actual budget for the program team, allocated as 15% from each collective, will have a large dependency on meeting fundraising goals. For this reason, fundraising, sponsor wrangling, grant writing, etc. will be both a primary responsibility of the program team as well as a valuable service.  
