@@ -18,10 +18,19 @@ The initial operating budget will be derived from the following:
 ![open learning labs projects - google sheets 2017-11-21 20-12-22](https://user-images.githubusercontent.com/113996/33109759-4ad94388-cef8-11e7-828c-32b93746ed19.png)
 
 ## Sustainability
-Projects and services are generally broken out as follows -
+
+[Open Learning Labs](https://opencollective.com/opensource) is a service provider that leverages the [OpenCollective](https://opencollective.com/) platform and community. A few examples of how Open Learning Labs can provide services are as follows:
 
 ### Sustaining OSS
-Providing a variety of services in partnership with existing OSS projects 
+Providing services to other collectives
+
+Funds can flow as follows:
+- Open Learning Labs helps direct resources (fundraising, marketing, events, social networking) to the client collective
+- Client collective sponsors monthly amount to [Open Learning Labs collective](https://opencollective.com/openlearninglabs) and the client collective appears on [Open Learning Labs collective](https://opencollective.com/openlearninglabs) as a sponsor or backer
+- If a partner like [Open Ulmus](https://opencollective.com/openulmus) is providing a portion of the services, [Open Learning Labs](https://opencollective.com/openlearninglabs) can allocate funds to [Open Ulmus collective](https://opencollective.com/openulmus)
+- Individuals doing the work can expense or invoice against [Open Learning Labs collective](https://opencollective.com/openlearninglabs) or the client collective
+
+Priority OSS projects and collectives include:
 * ELMS:LN
 * Open Ulmus
 * OpenProducer
@@ -32,6 +41,12 @@ Providing a variety of services in partnership with existing OSS projects
 
 ### White Label Service offerings
 Providing and/or supporting white label PaaS or SaaS offerings for new or existing open communities or initiatives 
+
+Funds can flow as follows:
+- Open Learning Labs helps direct resources (fundraising, marketing, events, social networking) to the platform collective (Open Ulmus, Drupal Open Learning, AMTV Digital Network, OpenProducer etc.)
+- Platform collective sponsors monthly amount to [Open Learning Labs collective](https://opencollective.com/openlearninglabs) and the platform collective appears on [Open Learning Labs collective](https://opencollective.com/openlearninglabs) as a sponsor or backer
+- Platform collective sponsors monthly amount to white label provider (Open Ulmus, Aegir) for hosting and add-on services
+- Individuals doing the work can expense or invoice against [Open Learning Labs collective](https://opencollective.com/openlearninglabs) or platform collective.
 
 #### Open Ulmus PaaS
 * Drupal Open Learning
@@ -44,7 +59,13 @@ Providing and/or supporting white label PaaS or SaaS offerings for new or existi
 * OpenProducer
 
 ### Open Media Networks
-Managing and expanding existing partner platforms 
+Managing and expanding existing partner platforms
+
+Funds can flow as follows:
+- Open Learning Labs helps direct resources (fundraising, marketing, events, social networking) to the partner collective 
+- Partner collective sponsors monthly amount to [Open Learning Labs collective](https://opencollective.com/openlearninglabs) and the partner collective appears on [Open Learning Labs collective](https://opencollective.com/openlearninglabs) as a sponsor or backer
+- Partner collective sponsors monthly amount to white label provider (Open Ulmus, Aegir) for hosting and add-on services
+- Individuals doing the work can expense or invoice against [Open Learning Labs collective](https://opencollective.com/openlearninglabs) or platform collective. 
 
 * All Music Television
 * Sounds and Colors Radio
