@@ -44,7 +44,7 @@ Priority OSS projects and collectives include:
 Providing and/or supporting white label PaaS or SaaS offerings for new or existing open communities or initiatives 
 
 Funds can flow as follows:
-- Open Learning Labs helps direct resources (fundraising, marketing, events, social networking) to the platform collective (Open Ulmus, Drupal Open Learning, AMTV Digital Network, OpenProducer etc.)
+- Open Learning Labs helps direct resources (fundraising, marketing, events, social networking) to the platform collective (Open Ulmus, Drupal Open Learning etc.)
 - Platform collective sponsors monthly amount to [Open Learning Labs collective](https://opencollective.com/openlearninglabs) and the platform collective appears on [Open Learning Labs collective](https://opencollective.com/openlearninglabs) as a sponsor or backer
 - Platform collective sponsors monthly amount to white label provider (Open Ulmus, Aegir) for hosting and add-on services
 - Individuals doing the work can expense or invoice against [Open Learning Labs collective](https://opencollective.com/openlearninglabs) or platform collective.
@@ -52,9 +52,7 @@ Funds can flow as follows:
 #### Open Ulmus PaaS
 * Drupal Open Learning
 * Drupal Dojo
-* AMTV Digital Network
 * Open Media Learning
-* OpenProducer Collective
 
 #### OpenProducer SaaS 
 * OpenProducer
@@ -70,6 +68,7 @@ Funds can flow as follows:
 - Individuals doing the work can expense or invoice against [Open Learning Labs collective](https://opencollective.com/openlearninglabs) or platform collective. 
 
 Priority partner projects include:
+* AMTV Digital Network
 * All Music Television
 * Sounds and Colors Radio
 
