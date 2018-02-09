@@ -32,7 +32,6 @@ Funds can flow as follows:
 
 Priority OSS projects and collectives include:
 * ELMS:LN
-* Open Ulmus
 * OpenProducer
 * Aegir
 * Open Social
@@ -51,14 +50,16 @@ Funds can flow as follows:
 
 #### Open Ulmus PaaS
 * Drupal Open Learning
-* Drupal Dojo
 * Open Media Learning
+* Open Ulmus
+* AMTV Digital Network
+
 
 #### OpenProducer SaaS 
 * OpenProducer
 * LibreTime
 
-### Open Media Networks
+### Partner platforms
 Managing and expanding existing partner platforms
 
 Funds can flow as follows:
@@ -68,7 +69,7 @@ Funds can flow as follows:
 - Individuals doing the work can expense or invoice against [Open Learning Labs collective](https://opencollective.com/openlearninglabs) or platform collective. 
 
 Priority partner projects include:
-* AMTV Digital Network
+* Drupal Dojo
 * All Music Television
 * Sounds and Colors Radio
 
