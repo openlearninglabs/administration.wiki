@@ -32,6 +32,7 @@ Funds can flow as follows:
 
 Priority OSS projects and collectives include:
 * ELMS:LN
+* Open Ulmus
 * OpenProducer
 * Aegir
 * Open Social
