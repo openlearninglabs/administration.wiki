@@ -1,15 +1,5 @@
 ## Open Source Projects
 
-### OpenProducer
-* Website - http://getopenproducer.com/
-* Primary repository - https://github.com/OpenProducer/openproducer
-* OpenCollective - https://opencollective.com/openproducerplatform
-
-### LibreTime
-* Website - http://libretime.org/
-* Primary repository - https://github.com/LibreTime/libretime
-* OpenCollective - N/A
-
 ### Open Social
 * Website - https://www.getopensocial.com/
 * Primary repository - https://github.com/goalgorilla/open_social
@@ -18,6 +8,16 @@
 ### Thunder
 * Website - https://thunder.org/
 * Primary repository - https://github.com/BurdaMagazinOrg/thunder-distribution
+* OpenCollective - N/A
+
+### OpenProducer
+* Website - http://getopenproducer.com/
+* Primary repository - https://github.com/OpenProducer/openproducer
+* OpenCollective - https://opencollective.com/openproducerplatform
+
+### LibreTime
+* Website - http://libretime.org/
+* Primary repository - https://github.com/LibreTime/libretime
 * OpenCollective - N/A
 
 ### ELMS:LN
