@@ -62,12 +62,12 @@
 ### Drupal Dojo
 * Website - http://drupaldojo.org/
 * Primary repository - https://github.com/DrupalOpenLearning/drupaldojo
-* OpenCollective - https://opencollective.com/drupaldojo
+* Open Collective - https://opencollective.com/drupaldojo
 
 ### Drupal Open Learning
 * Website - http://drupalopenlearning.org/
 * Primary repository - https://github.com/DrupalOpenLearning/drupalopenlearning
-* OpenCollective - https://opencollective.com/drupalopenlearning
+* Open Collective - https://opencollective.com/drupalopenlearning
 
 ### SustainOSS
 * Website - https://sustainoss.org/
