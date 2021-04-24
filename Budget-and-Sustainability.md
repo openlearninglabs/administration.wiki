@@ -33,12 +33,8 @@ Funds can flow as follows:
 Priority OSS projects and collectives include:
 * ELMS:LN
 * Open Ulmus
-* OpenProducer
 * Aegir
 * Open Social
-* Thunder
-* LibreTime
-
 
 ### White Label Service offerings
 Providing and/or supporting white label PaaS or SaaS offerings for new or existing open communities or initiatives 
@@ -53,12 +49,7 @@ Funds can flow as follows:
 * Drupal Open Learning
 * Open Media Learning
 * Open Ulmus
-* AMTV Digital Network
 
-
-#### OpenProducer SaaS 
-* OpenProducer
-* LibreTime
 
 ### Partner platforms
 Managing and expanding existing partner platforms
@@ -71,8 +62,7 @@ Funds can flow as follows:
 
 Priority partner projects include:
 * Drupal Dojo
-* All Music Television
-* Sounds and Colors Radio
+* Drupal Open Learning
 
 ## Additional Notes
 While some projects require a significant amount upfront time required to be market ready or have sponsor/backer value; for the most part, the amount of available budget in a collective will dictate the amount of actual work project team members will commit. 
